@@ -5,11 +5,11 @@ permalink: /privacy-tr/
 
 # Offpose — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-**Yürürlük Tarihi:** pending final review  
+**Yürürlük Tarihi:** 29 Kasım 2026  
 **Son Güncelleme:** 29 Kasım 2026  
 **Veri Sorumlusu / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)  
 **İletişim:** `offpose@rmazan.com`  
-**Web Sitesi:** `https://rmazann.github.io/offpose-releases/` _(alan adı alındığında `https://offpose.app` adresine taşınacak)_
+**Web Sitesi:** `https://rmazann.github.io/offpose-releases/` _(alan adı alındığında `https://rmazann.github.io/offpose-releases/` adresine taşınacak)_
 
 > **Kısa ve açık özet:** Offpose, Mac'te yakın arkadaşlarınla günde tek bir gerçek ön kamera fotoğrafı paylaştığın sakin bir uygulamadır. Yalnızca hesabını çalıştırmak, günlük bildirimini göndermek ve fotoğraflarını 24 saatliğine kabul edilmiş arkadaşlarına göstermek için gereken verileri işleriz. **Reklam yok**, **uygulamalar arası takip yok**, **veri satışı kesinlikle yok**. Fotoğraflar 24 saat sonra kaybolur; hesabını istediğin zaman uygulama içinden kalıcı olarak silebilirsin.
 
@@ -111,7 +111,7 @@ Ayrıca `offpose@rmazan.com` adresine e-posta göndererek de veri erişim veya s
 
 ## 7. Çocukların Gizliliği ve Yaş Sınırı
 
-Offpose çocuklara yönelik değildir. Offpose'u kullanmak için en az **13 yaşında** olmalısın — Avrupa Birliği / AEA üye devletlerinde yerel hukuk veli onayı olmaksızın dijital rıza yaşını **16** olarak belirliyorsa en az **16 yaşında** olmalısın.
+Offpose çocuklara yönelik değildir. Offpose'u kullanmak için, nerede yaşarsan yaşa, en az **16 yaşında** olmalısın.
 
 Geçerli yaş sınırının altındaki kişilerden bilerek kişisel veri toplamayız. Bir çocuğun hesap oluşturduğunu fark edersen lütfen `offpose@rmazan.com` adresine yaz; hesabı ve ilişkili verileri hızla silelim.
 
@@ -127,6 +127,8 @@ KVKK'nın 10. maddesi kapsamında aydınlatma ve 11. maddesi kapsamındaki hakla
 - **KVKK m. 11 hakların:** Kişisel verilerinin işlenip işlenmediğini öğrenme; işlenmişse bilgi talep etme; işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini ve bunun üçüncü kişilere bildirilmesini isteme; KVKK m. 7 çerçevesinde silinmesini veya yok edilmesini isteme; münhasıran otomatik sistemlerle analiz sonucu aleyhine bir sonucun ortaya çıkmasına itiraz etme; kanuna aykırı işleme sebebiyle zarara uğrarsan giderilmesini talep etme.
 - **Başvuru:** Haklarını kullanmak için `offpose@rmazan.com` adresine e-posta gönderebilirsin. Başvuruların en kısa sürede ve en geç **30 gün** içinde yanıtlanır.
 
+**Yurt dışına aktarım (KVKK m. 9):** Hizmet sağlayıcılarımız verileri Türkiye dışında işler (Supabase ve Resend AB'de; Apple ve Google küresel olarak). Bu aktarımlar, 6698 sayılı Kanun'un 9. maddesinin 4. fıkrası uyarınca sağlayıcılarla yapılan standart sözleşmelere dayanır; standart sözleşmeler kanunun öngördüğü şekilde Kişisel Verileri Koruma Kurumu'na bildirilir.
+
 ### Avrupa Birliği / AEA ve Birleşik Krallık Kullanıcıları İçin (GDPR)
 
 AEA veya Birleşik Krallık'ta bulunuyorsan **GDPR** (ve UK GDPR) kapsamında:
@@ -135,6 +137,8 @@ AEA veya Birleşik Krallık'ta bulunuyorsan **GDPR** (ve UK GDPR) kapsamında:
 - **Hukuki dayanaklar:** Sözleşmenin ifası (Madde 6(1)(b)), meşru menfaat — güvenlik ve kural bütünlüğü (Madde 6(1)(f)) ve isteğe bağlı izinler için açık rıza (Madde 6(1)(a)).
 - **Hakların:** Erişim, düzeltme, silme ("unutulma hakkı"), işlemenin kısıtlanması, veri taşınabilirliği, meşru menfaate dayalı işlemeye itiraz, rızayı geri çekme ve yerel veri koruma otoritesine şikayette bulunma hakkı.
 - **Uluslararası veri aktarımı:** Ana sunucu ve e-posta altyapısı AB'de (Almanya ve İrlanda) çalışır; APNs ve isteğe bağlı Google/Apple girişleri AEA dışına aktarım içerebilir ve Standart Sözleşme Maddeleri veya ilgili güvencelere tabidir.
+
+**AB temsilcisi (GDPR m. 27):** AB'deki kullanıcıların verilerini yalnızca arızi olarak, özel nitelikli verileri geniş ölçekte işlemeden ve hakları bakımından risk oluşturması beklenmeyecek şekilde işliyoruz; bu nedenle m. 27(2)(a) uyarınca AB temsilcisi atanmamıştır. Bize doğrudan `offpose@rmazan.com` adresinden ulaşabilirsin.
 
 ---
 

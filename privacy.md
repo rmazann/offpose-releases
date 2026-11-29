@@ -5,11 +5,11 @@ permalink: /privacy/
 
 # Offpose — Privacy Policy
 
-**Effective Date:** pending final review  
+**Effective Date:** November 29, 2026  
 **Last Updated:** November 29, 2026  
 **Operator / Data Controller:** Ramazan Tutar (individual developer, Türkiye)  
 **Contact:** `offpose@rmazan.com`  
-**Website:** `https://rmazann.github.io/offpose-releases/` _(moves to `https://offpose.app` once the domain is registered)_
+**Website:** `https://rmazann.github.io/offpose-releases/` _(moves to `https://rmazann.github.io/offpose-releases/` once the domain is registered)_
 
 > **Plain-language summary:** Offpose is a quiet macOS app for sharing one candid front-camera photo a day with close friends. We collect only what is strictly needed to run your account, send your daily alert, and show photos to your accepted friends for 24 hours. We show **no ads**, do **no cross-app tracking**, and **never sell your data**. Photos vanish after 24 hours, and you can permanently delete your entire account inside the app at any time.
 
@@ -111,7 +111,7 @@ You may also request account deletion or a copy of your data by e-mailing `offpo
 
 ## 7. Children's Privacy & Minimum Age
 
-Offpose is not directed to children. You must be at least **13 years old** to use Offpose — or at least **16 years old** if you live in an EU/EEA country where local law sets the minimum digital consent age at 16 without parental authorization.
+Offpose is not directed to children. You must be at least **16 years old** to use Offpose, wherever you live.
 
 We do not knowingly collect personal data from anyone below the applicable minimum age. If you believe a child has created an account, please contact `offpose@rmazan.com` and we will promptly delete the account and its data.
 
@@ -132,6 +132,8 @@ Under Article 11 of Law No. 6698 (**KVKK**), you have the right to:
 
 We process your personal data based on Article 5(2)(c) (performance of our service agreement with you), Article 5(2)(f) (legitimate interests such as account security and preventing abuse), and Article 5(1) (explicit consent where required). To exercise your KVKK rights, e-mail `offpose@rmazan.com`. We will respond as soon as possible and within **30 days**.
 
+**Transfers abroad (KVKK Art. 9):** Our service providers process data outside Türkiye (Supabase and Resend in the EU; Apple and Google globally). These transfers rely on standard contracts with the providers under Article 9(4) of Law No. 6698, which we notify to the Personal Data Protection Authority as required.
+
 ### For Users in the EU / EEA & UK (GDPR)
 
 If you are located in the European Economic Area or the UK, under the **GDPR** (and UK GDPR):
@@ -143,6 +145,8 @@ If you are located in the European Economic Area or the UK, under the **GDPR** (
   - **Consent (Art. 6(1)(a)):** Optional device permissions (front camera, notifications) and optional profile avatar, which you can withdraw at any time in macOS System Settings or in-app.
 - **Your rights:** Access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, objection to processing based on legitimate interests, withdrawal of consent, and the right to lodge a complaint with your local supervisory authority.
 - **International data transfers:** Core backend and e-mail infrastructure run in the EU (Germany and Ireland). Push notifications (Apple APNs) and optional Google/Apple sign-in may involve transfers outside the EEA, governed by Standard Contractual Clauses or applicable adequacy frameworks.
+
+**EU representative (GDPR Art. 27):** We process EU users' data only occasionally, without large-scale processing of special categories of data and in a way unlikely to result in a risk to your rights; under Art. 27(2)(a) we have therefore not designated an EU representative. You can contact us directly at `offpose@rmazan.com`.
 
 ---
 

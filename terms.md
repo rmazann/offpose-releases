@@ -5,11 +5,11 @@ permalink: /terms/
 
 # Offpose — Terms of Use
 
-**Effective Date:** pending final review  
+**Effective Date:** November 29, 2026  
 **Last Updated:** November 29, 2026  
 **Operator:** Ramazan Tutar (individual developer, Türkiye)  
 **Contact:** `offpose@rmazan.com`  
-**Website:** `https://rmazann.github.io/offpose-releases/` _(moves to `https://offpose.app` once the domain is registered)_
+**Website:** `https://rmazann.github.io/offpose-releases/` _(moves to `https://rmazann.github.io/offpose-releases/` once the domain is registered)_
 
 Please read these Terms of Use ("Terms") carefully before using **Offpose** (the macOS application and related backend services). By creating an account or using Offpose, you agree to these Terms and our [Privacy Policy](./privacy.en.md). If you do not agree, do not use Offpose.
 
@@ -17,7 +17,7 @@ Please read these Terms of Use ("Terms") carefully before using **Offpose** (the
 
 ## 1. Eligibility & Age Requirements
 
-To use Offpose, you must be at least **13 years old** — or at least **16 years old** if you live in an EU/EEA Member State where local law requires age 16 for digital consent without parental authorization. You must also have the legal capacity to agree to these Terms (or have your parent/guardian's permission where required by local law).
+To use Offpose, you must be at least **16 years old**, wherever you live. You must also have the legal capacity to agree to these Terms.
 
 ---
 
@@ -62,6 +62,8 @@ You agree **not** to post, upload, or do anything on Offpose that:
 
 Because Offpose photos disappear after 24 hours, please only add people you trust as friends. Remember that friends could still take a screenshot of a photo while it is visible — Offpose cannot prevent macOS screenshots.
 
+**Reporting content or users.** If a photo or account breaks these Terms or the law, e-mail `offpose@rmazan.com` with the username and a short description. We review reports within 24 hours and remove unlawful content or suspend accounts where necessary; we also act on notices from competent authorities. Photos disappear automatically after 24 hours.
+
 ---
 
 ## 5. License to Use the App
@@ -93,7 +95,7 @@ To the fullest extent permitted by applicable law, Ramazan Tutar will not be lia
 
 ## 8. Governing Law & Disputes
 
-These Terms are governed by the laws of the **Republic of Türkiye**, without regard to conflict-of-law principles. Any dispute arising out of or relating to these Terms or Offpose shall be subject to the jurisdiction of the courts and enforcement offices of Türkiye, unless mandatory consumer protection laws in your country of residence grant you the right to bring claims in your local courts and under your local mandatory laws.
+These Terms are governed by the laws of the **Republic of Türkiye**, without regard to conflict-of-law principles. Any dispute arising out of or relating to these Terms or Offpose shall be subject to the jurisdiction of the courts and enforcement offices of Istanbul (Çağlayan), Türkiye, without prejudice to your right as a consumer to apply to the consumer arbitration committees and consumer courts of your place of residence under Turkish Law No. 6502, and unless mandatory consumer protection laws in your country of residence grant you the right to bring claims in your local courts and under your local mandatory laws.
 
 ---
 

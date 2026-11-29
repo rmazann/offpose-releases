@@ -5,11 +5,11 @@ permalink: /terms-tr/
 
 # Offpose — Kullanım Koşulları
 
-**Yürürlük Tarihi:** pending final review  
+**Yürürlük Tarihi:** 29 Kasım 2026  
 **Son Güncelleme:** 29 Kasım 2026  
 **İşletmeci / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)  
 **İletişim:** `offpose@rmazan.com`  
-**Web Sitesi:** `https://offpose.app`
+**Web Sitesi:** `https://rmazann.github.io/offpose-releases/`
 
 Lütfen **Offpose** macOS uygulamasını ve ilgili sunucu hizmetlerini kullanmadan önce bu Kullanım Koşulları'nı ("Koşullar") dikkatlice okuyun. Hesap oluşturarak veya Offpose'u kullanarak bu Koşullar'ı ve [Gizlilik Politikası](./privacy.tr.md)'nı kabul etmiş olursunuz. Kabul etmiyorsanız Offpose'u kullanmayın.
 
@@ -17,7 +17,7 @@ Lütfen **Offpose** macOS uygulamasını ve ilgili sunucu hizmetlerini kullanmad
 
 ## 1. Kullanım Şartı ve Yaş Sınırı
 
-Offpose'u kullanabilmek için en az **13 yaşında** olmalısın — Avrupa Birliği / AEA üye devletlerinde yerel mevzuat veli izni olmaksızın dijital rıza yaşını **16** olarak belirliyorsa en az **16 yaşında** olmalısın. Ayrıca bu Koşullar'ı kabul edebilecek hukuki ehliyete (veya yerel hukukun gerektirdiği durumlarda veli/vasi onayına) sahip olmalısın.
+Offpose'u kullanabilmek için, nerede yaşarsan yaşa, en az **16 yaşında** olmalı ve bu Koşullar'ı kabul edebilecek hukuki ehliyete sahip olmalısın.
 
 ---
 
@@ -62,6 +62,8 @@ Offpose'ta aşağıdakileri yapmayacağını kabul edersin:
 
 Fotoğraflar 24 saat sonra silinse de lütfen yalnızca güvendiğin kişileri arkadaş olarak ekle. Fotoğraf görünür olduğu süre içinde arkadaşlarının ekran görüntüsü alabileceğini unutma — Offpose macOS ekran görüntüsü alımını engelleyemez.
 
+**İçerik veya kullanıcı bildirimi.** Bu Koşullar'ı ya da hukuku ihlal eden bir fotoğraf veya hesap görürsen kullanıcı adını ve kısa bir açıklamayı `offpose@rmazan.com` adresine gönder. Bildirimleri 24 saat içinde inceler, hukuka aykırı içeriği kaldırır ve gerektiğinde hesabı askıya alırız; yetkili makamların bildirimlerini de yerine getiririz. Fotoğraflar 24 saat sonra zaten otomatik olarak silinir.
+
 ---
 
 ## 5. Uygulama Kullanım Lisansı
@@ -93,7 +95,7 @@ Yürürlükteki hukukun izin verdiği azami ölçüde, Ramazan Tutar Offpose'un 
 
 ## 8. Uygulanacak Hukuk ve Uyuşmazlıklar
 
-Bu Koşullar, kanunlar ihtilafı kuralları hariç olmak üzere **Türkiye Cumhuriyeti kanunlarına** tabidir. Bu Koşullar'dan veya Offpose kullanımından doğan uyuşmazlıklarda Türkiye mahkemeleri ve icra daireleri yetkilidir; ancak yerleşim yerindeki emredici tüketici koruma kanunlarının yerel mahkemelere başvurma ve yerel emredici hükümlerden yararlanma hakkı tanıdığı durumlar saklıdır.
+Bu Koşullar, kanunlar ihtilafı kuralları hariç olmak üzere **Türkiye Cumhuriyeti kanunlarına** tabidir. Bu Koşullar'dan veya Offpose kullanımından doğan uyuşmazlıklarda İstanbul (Çağlayan) mahkemeleri ve icra daireleri yetkilidir; 6502 sayılı Kanun uyarınca yerleşim yerindeki tüketici hakem heyetlerine ve tüketici mahkemelerine başvurma hakkın saklıdır; ancak yerleşim yerindeki emredici tüketici koruma kanunlarının yerel mahkemelere başvurma ve yerel emredici hükümlerden yararlanma hakkı tanıdığı durumlar saklıdır.
 
 ---
 
