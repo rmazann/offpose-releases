@@ -1,18 +1,29 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Offpose</title>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Sun, 29 Nov 2026 20:43:59 +0300</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.1/Offpose.dmg" length="6432488" type="application/octet-stream" sparkle:edSignature="nt/iwtbiFX4GRJW9EM/4IqhSxpnagUtuaw+Dv3WamacYbC0lpEFserEWP1Dwkt0P0XMtk09IqFCFsgRXdjbKAA=="/>
+        </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Sun, 29 Nov 2026 18:07:39 +0300</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.0/Offpose.dmg" length="6597055" type="application/octet-stream" sparkle:edSignature="EmGsmgWMeYfzwxM+e81xmzFb8td5cmE3PF270FL4Fmc9i7yXSueY4mzH+WsMcunoO/PfymjMpeKOfFheZdC2Bw=="></enclosure>
+            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.0/Offpose.dmg" length="6597055" type="application/octet-stream" sparkle:edSignature="EmGsmgWMeYfzwxM+e81xmzFb8td5cmE3PF270FL4Fmc9i7yXSueY4mzH+WsMcunoO/PfymjMpeKOfFheZdC2Bw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: rNF0WoKxtUotPdTe59Wf38vZLKD6SBD+Wft92CnaOKObOq6LQUssDKhbemWzn28veVtD7+H7T3vO79zuKz5nBQ==
-length: 1040
+</rss>
+<!-- sparkle-signatures:
+edSignature: JNNcSZ3yGPHlcM+4QFA5LENmfgvkvKiOxw3xi2MfLQ+CH0WsK2KKBAirm6xoB6JJVCmFpbHcBA63ctRhKzOQDA==
+length: 1633
 -->
