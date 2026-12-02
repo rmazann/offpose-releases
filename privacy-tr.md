@@ -8,8 +8,8 @@ permalink: /privacy-tr/
 **Yürürlük Tarihi:** 29 Kasım 2026  
 **Son Güncelleme:** 29 Kasım 2026  
 **Veri Sorumlusu / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)  
-**İletişim:** `offpose@rmazan.com`  
-**Web Sitesi:** `https://rmazann.github.io/offpose-releases/` _(alan adı alındığında `https://rmazann.github.io/offpose-releases/` adresine taşınacak)_
+**İletişim:** `offpose@offpose.app`  
+**Web Sitesi:** `https://offpose.app/`
 
 > **Kısa ve açık özet:** Offpose, Mac'te yakın arkadaşlarınla günde tek bir gerçek ön kamera fotoğrafı paylaştığın sakin bir uygulamadır. Yalnızca hesabını çalıştırmak, günlük bildirimini göndermek ve fotoğraflarını 24 saatliğine kabul edilmiş arkadaşlarına göstermek için gereken verileri işleriz. **Reklam yok**, **uygulamalar arası takip yok**, **veri satışı kesinlikle yok**. Fotoğraflar 24 saat sonra kaybolur; hesabını istediğin zaman uygulama içinden kalıcı olarak silebilirsin.
 
@@ -50,7 +50,7 @@ Yalnızca Offpose'un çalışması için zorunlu olan verileri toplarız:
 - **Arka planda kamera veya mikrofon erişimi yok.** Ön kamera yalnızca bugünkü bildirimi açtığında devreye girer; mikrofon hiçbir zaman kullanılmaz.
 - **Kişisel verilerin satılması, kiralanması veya aracılarla paylaşılması söz konusu değildir.**
 
-Offpose, güncellemeleri Sparkle ile GitHub Pages (`rmazann.github.io`) üzerinden indirilen imzalı bir güncelleme dosyasıyla kontrol eder. Bu istek yalnızca standart HTTP başlıklarını (uygulama adı ve sürümü, macOS sürümü) içerir; Sparkle'ın isteğe bağlı sistem profili raporlaması **kapalıdır**.
+Offpose, güncellemeleri Sparkle ile `offpose.app` (GitHub Pages üzerinde barındırılır) adresinden indirilen imzalı bir güncelleme dosyasıyla kontrol eder. Bu istek yalnızca standart HTTP başlıklarını (uygulama adı ve sürümü, macOS sürümü) içerir; Sparkle'ın isteğe bağlı sistem profili raporlaması **kapalıdır**.
 
 ---
 
@@ -88,7 +88,7 @@ Hesabını ve fotoğraflarını korumak için makul teknik ve idari tedbirler uy
 - Fotoğraflardaki EXIF/GPS üst verileri yüklenmeden önce Mac'inde temizlenir.
 - Oturum bilgileri macOS Anahtar Zinciri'nde saklanır.
 
-İnternet üzerinden hiçbir aktarım veya depolama yöntemi %100 güvenlik garanti edemez. Yetkisiz erişimden şüphelenirsen lütfen derhal `offpose@rmazan.com` adresinden bize ulaş.
+İnternet üzerinden hiçbir aktarım veya depolama yöntemi %100 güvenlik garanti edemez. Yetkisiz erişimden şüphelenirsen lütfen derhal `offpose@offpose.app` adresinden bize ulaş.
 
 ---
 
@@ -105,7 +105,7 @@ Hesabını sildiğinde:
 - Depolamadaki tüm fotoğraf ve profil görsellerin kalıcı olarak kaldırılır.
 - Kimlik doğrulama kaydın, profilin, arkadaşlıkların, deneme kayıtların ve paylaşımların kalıcı olarak silinir.
 
-Ayrıca `offpose@rmazan.com` adresine e-posta göndererek de veri erişim veya silme talebinde bulunabilirsin.
+Ayrıca `offpose@offpose.app` adresine e-posta göndererek de veri erişim veya silme talebinde bulunabilirsin.
 
 ---
 
@@ -113,7 +113,7 @@ Ayrıca `offpose@rmazan.com` adresine e-posta göndererek de veri erişim veya s
 
 Offpose çocuklara yönelik değildir. Offpose'u kullanmak için, nerede yaşarsan yaşa, en az **16 yaşında** olmalısın.
 
-Geçerli yaş sınırının altındaki kişilerden bilerek kişisel veri toplamayız. Bir çocuğun hesap oluşturduğunu fark edersen lütfen `offpose@rmazan.com` adresine yaz; hesabı ve ilişkili verileri hızla silelim.
+Geçerli yaş sınırının altındaki kişilerden bilerek kişisel veri toplamayız. Bir çocuğun hesap oluşturduğunu fark edersen lütfen `offpose@offpose.app` adresine yaz; hesabı ve ilişkili verileri hızla silelim.
 
 ---
 
@@ -125,7 +125,7 @@ KVKK'nın 10. maddesi kapsamında aydınlatma ve 11. maddesi kapsamındaki hakla
 
 - **Toplama yöntemi ve hukuki sebepler:** Kişisel verilerin, Offpose macOS uygulaması aracılığıyla elektronik ortamda; KVKK m. 5/2-c (hizmet sözleşmesinin kurulması ve ifası), m. 5/2-f (hesap güvenliği ve kötüye kullanımın önlenmesi için meşru menfaat) ve gerekli hallerde m. 5/1 (açık rıza) hukuki sebeplerine dayanılarak işlenir.
 - **KVKK m. 11 hakların:** Kişisel verilerinin işlenip işlenmediğini öğrenme; işlenmişse bilgi talep etme; işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini ve bunun üçüncü kişilere bildirilmesini isteme; KVKK m. 7 çerçevesinde silinmesini veya yok edilmesini isteme; münhasıran otomatik sistemlerle analiz sonucu aleyhine bir sonucun ortaya çıkmasına itiraz etme; kanuna aykırı işleme sebebiyle zarara uğrarsan giderilmesini talep etme.
-- **Başvuru:** Haklarını kullanmak için `offpose@rmazan.com` adresine e-posta gönderebilirsin. Başvuruların en kısa sürede ve en geç **30 gün** içinde yanıtlanır.
+- **Başvuru:** Haklarını kullanmak için `offpose@offpose.app` adresine e-posta gönderebilirsin. Başvuruların en kısa sürede ve en geç **30 gün** içinde yanıtlanır.
 
 **Yurt dışına aktarım (KVKK m. 9):** Hizmet sağlayıcılarımız verileri Türkiye dışında işler (Supabase ve Resend AB'de; Apple ve Google küresel olarak). Bu aktarımlar, 6698 sayılı Kanun'un 9. maddesinin 4. fıkrası uyarınca sağlayıcılarla yapılan standart sözleşmelere dayanır; standart sözleşmeler kanunun öngördüğü şekilde Kişisel Verileri Koruma Kurumu'na bildirilir.
 
@@ -133,12 +133,12 @@ KVKK'nın 10. maddesi kapsamında aydınlatma ve 11. maddesi kapsamındaki hakla
 
 AEA veya Birleşik Krallık'ta bulunuyorsan **GDPR** (ve UK GDPR) kapsamında:
 
-- **Veri Sorumlusu:** Ramazan Tutar, Türkiye (`offpose@rmazan.com`).
+- **Veri Sorumlusu:** Ramazan Tutar, Türkiye (`offpose@offpose.app`).
 - **Hukuki dayanaklar:** Sözleşmenin ifası (Madde 6(1)(b)), meşru menfaat — güvenlik ve kural bütünlüğü (Madde 6(1)(f)) ve isteğe bağlı izinler için açık rıza (Madde 6(1)(a)).
 - **Hakların:** Erişim, düzeltme, silme ("unutulma hakkı"), işlemenin kısıtlanması, veri taşınabilirliği, meşru menfaate dayalı işlemeye itiraz, rızayı geri çekme ve yerel veri koruma otoritesine şikayette bulunma hakkı.
 - **Uluslararası veri aktarımı:** Ana sunucu ve e-posta altyapısı AB'de (Almanya ve İrlanda) çalışır; APNs ve isteğe bağlı Google/Apple girişleri AEA dışına aktarım içerebilir ve Standart Sözleşme Maddeleri veya ilgili güvencelere tabidir.
 
-**AB temsilcisi (GDPR m. 27):** AB'deki kullanıcıların verilerini yalnızca arızi olarak, özel nitelikli verileri geniş ölçekte işlemeden ve hakları bakımından risk oluşturması beklenmeyecek şekilde işliyoruz; bu nedenle m. 27(2)(a) uyarınca AB temsilcisi atanmamıştır. Bize doğrudan `offpose@rmazan.com` adresinden ulaşabilirsin.
+**AB temsilcisi (GDPR m. 27):** AB'deki kullanıcıların verilerini yalnızca arızi olarak, özel nitelikli verileri geniş ölçekte işlemeden ve hakları bakımından risk oluşturması beklenmeyecek şekilde işliyoruz; bu nedenle m. 27(2)(a) uyarınca AB temsilcisi atanmamıştır. Bize doğrudan `offpose@offpose.app` adresinden ulaşabilirsin.
 
 ---
 
@@ -153,4 +153,4 @@ Bu Gizlilik Politikası'nı zaman zaman güncelleyebiliriz. Önemli değişiklik
 Gizlilikle ilgili her türlü soru veya talebin için doğrudan ulaşabilirsin:
 
 - **Geliştirici / Veri Sorumlusu:** Ramazan Tutar (bireysel geliştirici, Türkiye)
-- **E-posta:** `offpose@rmazan.com`
+- **E-posta:** `offpose@offpose.app`

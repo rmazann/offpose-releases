@@ -8,8 +8,8 @@ permalink: /terms/
 **Effective Date:** November 29, 2026  
 **Last Updated:** November 29, 2026  
 **Operator:** Ramazan Tutar (individual developer, Türkiye)  
-**Contact:** `offpose@rmazan.com`  
-**Website:** `https://rmazann.github.io/offpose-releases/` _(moves to `https://rmazann.github.io/offpose-releases/` once the domain is registered)_
+**Contact:** `offpose@offpose.app`  
+**Website:** `https://offpose.app/`
 
 Please read these Terms of Use ("Terms") carefully before using **Offpose** (the macOS application and related backend services). By creating an account or using Offpose, you agree to these Terms and our [Privacy Policy](./privacy.en.md). If you do not agree, do not use Offpose.
 
@@ -62,7 +62,7 @@ You agree **not** to post, upload, or do anything on Offpose that:
 
 Because Offpose photos disappear after 24 hours, please only add people you trust as friends. Remember that friends could still take a screenshot of a photo while it is visible — Offpose cannot prevent macOS screenshots.
 
-**Reporting content or users.** If a photo or account breaks these Terms or the law, e-mail `offpose@rmazan.com` with the username and a short description. We review reports within 24 hours and remove unlawful content or suspend accounts where necessary; we also act on notices from competent authorities. Photos disappear automatically after 24 hours.
+**Reporting content or users.** If a photo or account breaks these Terms or the law, e-mail `offpose@offpose.app` with the username and a short description. We review reports within 24 hours and remove unlawful content or suspend accounts where necessary; we also act on notices from competent authorities. Photos disappear automatically after 24 hours.
 
 ---
 
@@ -76,7 +76,7 @@ You may not copy, modify, redistribute, sell, rent, sublicense, decompile, or re
 
 ## 6. Termination & Account Deletion
 
-- **By you:** You can stop using Offpose and permanently delete your account at any time via **Settings → Delete account** inside the app (or by e-mailing `offpose@rmazan.com`).
+- **By you:** You can stop using Offpose and permanently delete your account at any time via **Settings → Delete account** inside the app (or by e-mailing `offpose@offpose.app`).
 - **By us:** We may suspend or terminate your account if you violate these Terms, abuse the service, create safety/legal risk, or if we discontinue Offpose (in which case we will provide reasonable advance notice where feasible).
 
 Upon deletion or termination, your license to use the app ends and your account data is removed as described in the [Privacy Policy](./privacy.en.md).
@@ -110,4 +110,4 @@ We may update these Terms as Offpose evolves. When we make material changes, we 
 Questions, legal notices, or abuse reports can be sent to:
 
 - **Operator:** Ramazan Tutar (individual developer, Türkiye)
-- **E-mail:** `offpose@rmazan.com`
+- **E-mail:** `offpose@offpose.app`
