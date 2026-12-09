@@ -8,7 +8,7 @@ permalink: /privacy/
 **Effective Date:** November 29, 2026  
 **Last Updated:** December 9, 2026  
 **Operator / Data Controller:** Ramazan Tutar (individual developer, Türkiye)  
-**Contact:** `offpose@offpose.app`  
+**Contact:** `hi@offpose.app`  
 **Website:** `https://offpose.app/`
 
 > **Plain-language summary:** Offpose is a quiet macOS app for sharing one candid front-camera photo a day with close friends. We collect only what is strictly needed to run your account, send your daily alert, and show photos to your accepted friends for 24 hours. We show **no ads**, do **no cross-app tracking**, and **never sell your data**. Photos vanish after 24 hours, and you can permanently delete your entire account inside the app at any time.
@@ -36,7 +36,7 @@ We collect only the minimum data needed to run Offpose:
 | **APNs device token** | Deliver today's time-sensitive Offpose push notification to your Mac via Apple Push Notification service. | Unregistered when you sign out; deleted when you delete your account or if Apple reports the token invalid. |
 | **One front-camera photo per day** | Captured automatically after the 3·2·1 countdown when you open today's alert within 60 seconds. Resized on your Mac (≤ 1600 px) with **EXIF and GPS metadata stripped before upload**. | **Visible for 24 hours after posting**, then blocked immediately on our servers and **physically deleted from storage by an automated hourly cleanup job within the next hour**. |
 | **Optional photo caption** (up to 100 characters) | Shown with your photo to the same friends who can see it. You can add, change, or remove it while the photo is live. | Deleted together with the photo. |
-| **Reports and blocks** | If you report a user or photo, we store the reason, your optional note, and who/what was reported, and e-mail the report (including the reported photo's caption, if any) to `offpose@offpose.app` so we can review it. Blocks stop a user from finding you or sending you requests. | Until the report has been reviewed, or until either account is deleted; blocks until you unblock or delete your account. |
+| **Reports and blocks** | If you report a user or photo, we store the reason, your optional note, and who/what was reported, and e-mail the report (including the reported photo's caption, if any) to `hi@offpose.app` so we can review it. Blocks stop a user from finding you or sending you requests. | Until the report has been reviewed, or until either account is deleted; blocks until you unblock or delete your account. |
 
 ### Local Storage on Your Mac
 
@@ -91,7 +91,7 @@ We apply practical technical safeguards to protect your account and photos:
 - EXIF/GPS metadata is stripped from captured photos on your Mac before upload.
 - Session credentials are stored in the macOS Keychain.
 
-No internet service can guarantee 100% security, so please keep your Mac and account credentials secure and contact us promptly at `offpose@offpose.app` if you suspect unauthorized access.
+No internet service can guarantee 100% security, so please keep your Mac and account credentials secure and contact us promptly at `hi@offpose.app` if you suspect unauthorized access.
 
 ---
 
@@ -108,7 +108,7 @@ When you delete your account:
 - All of your stored photos and avatar files are permanently deleted from storage.
 - Your authentication record, profile, friendships, prompt attempts, and posts are permanently deleted.
 
-You may also request account deletion or a copy of your data by e-mailing `offpose@offpose.app`.
+You may also request account deletion or a copy of your data by e-mailing `hi@offpose.app`.
 
 ---
 
@@ -116,7 +116,7 @@ You may also request account deletion or a copy of your data by e-mailing `offpo
 
 Offpose is not directed to children. You must be at least **16 years old** to use Offpose, wherever you live.
 
-We do not knowingly collect personal data from anyone below the applicable minimum age. If you believe a child has created an account, please contact `offpose@offpose.app` and we will promptly delete the account and its data.
+We do not knowingly collect personal data from anyone below the applicable minimum age. If you believe a child has created an account, please contact `hi@offpose.app` and we will promptly delete the account and its data.
 
 ---
 
@@ -133,7 +133,7 @@ Under Article 11 of Law No. 6698 (**KVKK**), you have the right to:
 - Object to an adverse result arising from analysis exclusively through automated systems;
 - Claim compensation if you suffer damage due to unlawful processing.
 
-We process your personal data based on Article 5(2)(c) (performance of our service agreement with you), Article 5(2)(f) (legitimate interests such as account security and preventing abuse), and Article 5(1) (explicit consent where required). To exercise your KVKK rights, e-mail `offpose@offpose.app`. We will respond as soon as possible and within **30 days**.
+We process your personal data based on Article 5(2)(c) (performance of our service agreement with you), Article 5(2)(f) (legitimate interests such as account security and preventing abuse), and Article 5(1) (explicit consent where required). To exercise your KVKK rights, e-mail `hi@offpose.app`. We will respond as soon as possible and within **30 days**.
 
 **Transfers abroad (KVKK Art. 9):** Our service providers process data outside Türkiye (Supabase and Resend in the EU; Apple and Google globally). These transfers rely on standard contracts with the providers under Article 9(4) of Law No. 6698, which we notify to the Personal Data Protection Authority as required.
 
@@ -141,7 +141,7 @@ We process your personal data based on Article 5(2)(c) (performance of our servi
 
 If you are located in the European Economic Area or the UK, under the **GDPR** (and UK GDPR):
 
-- **Data Controller:** Ramazan Tutar, Türkiye (`offpose@offpose.app`).
+- **Data Controller:** Ramazan Tutar, Türkiye (`hi@offpose.app`).
 - **Lawful bases:**
   - **Contract (Art. 6(1)(b)):** Creating your account, delivering daily alerts, storing and sharing your 24-hour photos with accepted friends, and managing your friend list.
   - **Legitimate interests (Art. 6(1)(f)):** Preventing abuse, enforcing the 60-second and 24-hour rules, keeping the service secure and reliable.
@@ -149,7 +149,7 @@ If you are located in the European Economic Area or the UK, under the **GDPR** (
 - **Your rights:** Access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, objection to processing based on legitimate interests, withdrawal of consent, and the right to lodge a complaint with your local supervisory authority.
 - **International data transfers:** Core backend and e-mail infrastructure run in the EU (Germany and Ireland). Push notifications (Apple APNs) and optional Google/Apple sign-in may involve transfers outside the EEA, governed by Standard Contractual Clauses or applicable adequacy frameworks.
 
-**EU representative (GDPR Art. 27):** We process EU users' data only occasionally, without large-scale processing of special categories of data and in a way unlikely to result in a risk to your rights; under Art. 27(2)(a) we have therefore not designated an EU representative. You can contact us directly at `offpose@offpose.app`.
+**EU representative (GDPR Art. 27):** We process EU users' data only occasionally, without large-scale processing of special categories of data and in a way unlikely to result in a risk to your rights; under Art. 27(2)(a) we have therefore not designated an EU representative. You can contact us directly at `hi@offpose.app`.
 
 ---
 
@@ -164,4 +164,4 @@ If we update this Privacy Policy, we will change the "Last Updated" date above. 
 Questions, data requests, or privacy concerns? Reach out directly:
 
 - **Operator:** Ramazan Tutar (individual developer, Türkiye)
-- **E-mail:** `offpose@offpose.app`
+- **E-mail:** `hi@offpose.app`

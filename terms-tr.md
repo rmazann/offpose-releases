@@ -8,7 +8,7 @@ permalink: /terms-tr/
 **Yürürlük Tarihi:** 29 Kasım 2026  
 **Son Güncelleme:** 29 Kasım 2026  
 **İşletmeci / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)  
-**İletişim:** `offpose@offpose.app`  
+**İletişim:** `hi@offpose.app`  
 **Web Sitesi:** `https://offpose.app/`
 
 Lütfen **Offpose** macOS uygulamasını ve ilgili sunucu hizmetlerini kullanmadan önce bu Kullanım Koşulları'nı ("Koşullar") dikkatlice okuyun. Hesap oluşturarak veya Offpose'u kullanarak bu Koşullar'ı ve [Gizlilik Politikası](./privacy.tr.md)'nı kabul etmiş olursunuz. Kabul etmiyorsanız Offpose'u kullanmayın.
@@ -62,7 +62,7 @@ Offpose'ta aşağıdakileri yapmayacağını kabul edersin:
 
 Fotoğraflar 24 saat sonra silinse de lütfen yalnızca güvendiğin kişileri arkadaş olarak ekle. Fotoğraf görünür olduğu süre içinde arkadaşlarının ekran görüntüsü alabileceğini unutma — Offpose macOS ekran görüntüsü alımını engelleyemez.
 
-**İçerik veya kullanıcı bildirimi.** Bu Koşullar'ı ya da hukuku ihlal eden bir fotoğraf veya hesap görürsen kullanıcı adını ve kısa bir açıklamayı `offpose@offpose.app` adresine gönder. Bildirimleri 24 saat içinde inceler, hukuka aykırı içeriği kaldırır ve gerektiğinde hesabı askıya alırız; yetkili makamların bildirimlerini de yerine getiririz. Fotoğraflar 24 saat sonra zaten otomatik olarak silinir.
+**İçerik veya kullanıcı bildirimi.** Bu Koşullar'ı ya da hukuku ihlal eden bir fotoğraf veya hesap görürsen kullanıcı adını ve kısa bir açıklamayı `hi@offpose.app` adresine gönder. Bildirimleri 24 saat içinde inceler, hukuka aykırı içeriği kaldırır ve gerektiğinde hesabı askıya alırız; yetkili makamların bildirimlerini de yerine getiririz. Fotoğraflar 24 saat sonra zaten otomatik olarak silinir.
 
 ---
 
@@ -76,7 +76,7 @@ Emredici mevzuatın açıkça izin verdiği haller dışında uygulamayı kopyal
 
 ## 6. Fesih ve Hesap Silme
 
-- **Senin tarafından:** İstediğin zaman uygulama içinden **Ayarlar → Hesabı sil** yolunu izleyerek (veya `offpose@offpose.app` adresine yazarak) hesabını kalıcı olarak silebilir ve kullanımı sonlandırabilirsin.
+- **Senin tarafından:** İstediğin zaman uygulama içinden **Ayarlar → Hesabı sil** yolunu izleyerek (veya `hi@offpose.app` adresine yazarak) hesabını kalıcı olarak silebilir ve kullanımı sonlandırabilirsin.
 - **Bizim tarafımızdan:** Bu Koşullar'ı ihlal etmen, hizmeti kötüye kullanman, güvenlik/hukuki risk oluşturman veya Offpose hizmetini sonlandırmamız halinde (mümkün olduğunda makul ön bildirimle) hesabını askıya alabilir veya kapatabiliriz.
 
 Hesap silindiğinde veya kapatıldığında uygulamayı kullanım lisansın sona erer ve verilerin [Gizlilik Politikası](./privacy.tr.md)'nda açıklandığı biçimde silinir.
@@ -110,4 +110,4 @@ Offpose geliştikçe bu Koşullar'ı güncelleyebiliriz. Önemli değişiklikler
 Sorular, hukuki bildirimler veya kötüye kullanım şikayetleri için:
 
 - **İşletmeci / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)
-- **E-posta:** `offpose@offpose.app`
+- **E-posta:** `hi@offpose.app`
