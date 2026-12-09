@@ -2,7 +2,6 @@
 title: Gizlilik Politikası
 permalink: /privacy-tr/
 ---
-
 # Offpose — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
 **Yürürlük Tarihi:** 29 Kasım 2026  
@@ -37,6 +36,8 @@ Yalnızca Offpose'un çalışması için zorunlu olan verileri toplarız:
 | **Günde tek ön kamera fotoğrafı** | Bugünkü bildirimi 60 saniye içinde açtığında 3·2·1 geri sayımı sonrası otomatik çekilir. Yüklenmeden önce Mac'inde yeniden boyutlandırılır (≤ 1600 px) ve **EXIF/GPS konum üst verileri temizlenir**. | **Paylaşımdan 24 saat sonra erişime kapanır** ve izleyen **1 saat içinde otomatik saatlik temizlik göreviyle depolamadan fiziksel olarak silinir**. |
 | **İsteğe bağlı fotoğraf açıklaması** (en fazla 100 karakter) | Fotoğrafını görebilen aynı arkadaşlara fotoğrafla birlikte gösterilir. Fotoğraf yayındayken ekleyebilir, değiştirebilir veya kaldırabilirsin. | Fotoğrafla birlikte silinir. |
 | **Şikayetler ve engellemeler** | Bir kullanıcıyı veya fotoğrafı şikayet ettiğinde sebebi, isteğe bağlı notunu ve kimin/neyin şikayet edildiğini saklarız; incelemek için şikayeti (varsa fotoğraf açıklamasıyla birlikte) `hi@offpose.app` adresine e-postayla iletiriz. Engelleme, o kullanıcının seni bulmasını ve istek göndermesini durdurur. | Şikayet incelenene veya hesaplardan biri silinene kadar; engellemeler, engeli kaldırana veya hesabını silene kadar. |
+| **Çökme ve hata raporları** | Offpose çöktüğünde, donduğunda veya beklenmedik bir hata aldığında, sorunu düzeltebilmemiz için teknik bir rapor (uygulama sürümü, macOS sürümü, Mac modeli, hata izi ve son uygulama olaylarının kısa bir listesi) Sentry'ye gönderilir. Raporlar **e-posta, kullanıcı adı, fotoğraf, açıklama veya IP adresi içermez**; e-posta adresleri ve oturum belirteçleri gönderilmeden önce temizlenir, IP saklama kapalıdır. | En fazla 90 gün; ardından Sentry tarafından silinir. |
+| **Toplu kullanım sayıları** | Hizmetin nasıl gittiğini görmek ve kapasiteyi planlamak için saat dilimine göre günlük toplamlar (ör. yeni kayıt sayısı, kaç kişinin paylaştığı, kaç bildirimin kaçırıldığı). Yalnızca sayılardır; ad, e-posta veya fotoğraf içermez ve seni tanımlamaz. | Anonim istatistik olarak saklanır. |
 
 ### Mac'inde Yerel Olarak Saklananlar
 
@@ -47,7 +48,7 @@ Yalnızca Offpose'un çalışması için zorunlu olan verileri toplarız:
 ### Neleri TOPLAMIYORUZ?
 
 - **Reklam ve reklam ağları yok.**
-- **Üçüncü taraf davranışsal analitik veya uygulamalar arası takip yok.**
+- **Üçüncü taraf davranışsal analitik veya uygulamalar arası takip yok.** Yalnızca yukarıda anlatılan, kendi sunucularımızda hesaplanan anonim günlük sayıları tutarız.
 - **GPS / konum izni yok.** Yalnızca sistem saat dilimi adı okunur.
 - **Arka planda kamera veya mikrofon erişimi yok.** Ön kamera yalnızca bugünkü bildirimi açtığında veya kamera kontrolünü kendin açtığında devreye girer; kamera kontrolü önizlemesi kaydedilmez ve yüklenmez. Mikrofon hiçbir zaman kullanılmaz.
 - **Kişisel verilerin satılması, kiralanması veya aracılarla paylaşılması söz konusu değildir.**
@@ -73,7 +74,8 @@ Offpose'u çalıştırmak için yalnızca aşağıdaki sınırlı altyapı sağl
 | Sağlayıcı | Görev | Bölge / Konum | Gizlilik Politikası |
 |---|---|---|---|
 | **Supabase** | Veritabanı, kimlik doğrulama, özel dosya depolama, Edge Functions, zamanlanmış görevler ve temizlik | AB (Frankfurt, Almanya) | [supabase.com/privacy](https://supabase.com/privacy) |
-| **Resend** | Yalnızca işlemsel e-posta gönderimi (6 haneli kayıt doğrulama ve şifre sıfırlama kodları; pazarlama e-postası yok) | AB (İrlanda) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| **Resend** | Yalnızca işlemsel e-posta gönderimi (doğrulama ve şifre sıfırlama kodları ile hesap güvenliği bildirimleri; pazarlama e-postası yok) | AB (İrlanda) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| **Sentry** (Functional Software, Inc.) | Çökme ve hata raporları (e-posta, kullanıcı adı, fotoğraf veya IP adresi içermez) | AB (Frankfurt, Almanya) | [sentry.io/privacy](https://sentry.io/privacy/) |
 | **Apple (APNs ve Apple ile Giriş)** | macOS'a günlük bildirim iletimi; tercih edersen Apple ile giriş | Küresel (Apple altyapısı) | [apple.com/privacy](https://www.apple.com/privacy/) |
 | **Google (Google ile Giriş)** | Yalnızca "Google ile devam et" seçeneğini kullandığında kimlik doğrulama | Küresel (Google altyapısı) | [policies.google.com/privacy](https://policies.google.com/privacy) |
 

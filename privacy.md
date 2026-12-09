@@ -2,7 +2,6 @@
 title: Privacy Policy
 permalink: /privacy/
 ---
-
 # Offpose — Privacy Policy
 
 **Effective Date:** November 29, 2026  
@@ -37,6 +36,8 @@ We collect only the minimum data needed to run Offpose:
 | **One front-camera photo per day** | Captured automatically after the 3·2·1 countdown when you open today's alert within 60 seconds. Resized on your Mac (≤ 1600 px) with **EXIF and GPS metadata stripped before upload**. | **Visible for 24 hours after posting**, then blocked immediately on our servers and **physically deleted from storage by an automated hourly cleanup job within the next hour**. |
 | **Optional photo caption** (up to 100 characters) | Shown with your photo to the same friends who can see it. You can add, change, or remove it while the photo is live. | Deleted together with the photo. |
 | **Reports and blocks** | If you report a user or photo, we store the reason, your optional note, and who/what was reported, and e-mail the report (including the reported photo's caption, if any) to `hi@offpose.app` so we can review it. Blocks stop a user from finding you or sending you requests. | Until the report has been reviewed, or until either account is deleted; blocks until you unblock or delete your account. |
+| **Crash and error reports** | If Offpose crashes, freezes, or hits an unexpected error, a technical report (app version, macOS version, Mac model, stack trace, and a short trail of recent app events) is sent to Sentry so we can fix it. Reports carry **no e-mail, username, photos, captions, or IP address**; we scrub e-mail addresses and tokens before sending, and IP storage is turned off. | Up to 90 days, then deleted by Sentry. |
+| **Aggregate usage counts** | Daily totals per time zone (for example: new sign-ups, how many people posted, how many alerts were missed) so we can see how the service is doing and plan capacity. Counts only — they contain no names, e-mail addresses, or photos and cannot identify you. | Kept as anonymous statistics. |
 
 ### Local Storage on Your Mac
 
@@ -47,7 +48,7 @@ We collect only the minimum data needed to run Offpose:
 ### What We Do NOT Collect
 
 - **No ads and no ad networks.**
-- **No third-party behavioral analytics or cross-app tracking.**
+- **No third-party behavioral analytics or cross-app tracking.** We only keep the anonymous daily counts described above, computed on our own servers.
 - **No GPS or location permission.** We only read your Mac's system time zone name.
 - **No background camera or microphone access.** Your front camera activates only when you actively open today's Offpose alert or open the camera check yourself; the camera check preview is never saved or uploaded. Offpose never uses your microphone.
 - **No selling, renting, or brokering of personal data — ever.**
@@ -73,7 +74,8 @@ We rely on a small set of infrastructure providers solely to operate Offpose. Th
 | Provider | Role | Region / Location | Privacy Policy |
 |---|---|---|---|
 | **Supabase** | Database, authentication, private file storage, edge functions, scheduled cleanup & prompt jobs | EU (Frankfurt, Germany) | [supabase.com/privacy](https://supabase.com/privacy) |
-| **Resend** | Transactional e-mail delivery (6-digit sign-up verification codes and password-reset codes only; no marketing e-mails) | EU (Ireland) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| **Resend** | Transactional e-mail delivery (verification and password-reset codes and account security notices only; no marketing e-mails) | EU (Ireland) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| **Sentry** (Functional Software, Inc.) | Crash and error reports (no e-mail, username, photos, or IP address) | EU (Frankfurt, Germany) | [sentry.io/privacy](https://sentry.io/privacy/) |
 | **Apple (APNs & Sign in with Apple)** | Delivering daily push notifications to macOS; optional Sign in with Apple authentication | Global (Apple infrastructure) | [apple.com/privacy](https://www.apple.com/privacy/) |
 | **Google (Google Sign-In)** | Optional Google Sign-In authentication (used only if you choose "Continue with Google") | Global (Google infrastructure) | [policies.google.com/privacy](https://policies.google.com/privacy) |
 
