@@ -6,7 +6,7 @@ permalink: /privacy-tr/
 # Offpose — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
 **Yürürlük Tarihi:** 29 Kasım 2026  
-**Son Güncelleme:** 29 Kasım 2026  
+**Son Güncelleme:** 9 Aralık 2026  
 **Veri Sorumlusu / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)  
 **İletişim:** `offpose@offpose.app`  
 **Web Sitesi:** `https://offpose.app/`
@@ -35,11 +35,13 @@ Yalnızca Offpose'un çalışması için zorunlu olan verileri toplarız:
 | **Günlük an (prompt) deneme kayıtları** | Günün bildiriminin gönderilme, 60 sn içinde açılma, 30 sn içinde paylaşılma veya kaçırılma durumunu sunucu saatine göre doğrulama (günde tek hak ve paylaşmadan görememe kuralı). | Hesabın aktifken; hesabını sildiğinde silinir. |
 | **APNs cihaz belirteci (token)** | Günlük acil (time-sensitive) Offpose bildirimini Apple Push Notification service üzerinden Mac'ine iletme. | Çıkış yaptığında kaydı silinir; hesabını sildiğinde veya Apple geçersiz bildirdiğinde silinir. |
 | **Günde tek ön kamera fotoğrafı** | Bugünkü bildirimi 60 saniye içinde açtığında 3·2·1 geri sayımı sonrası otomatik çekilir. Yüklenmeden önce Mac'inde yeniden boyutlandırılır (≤ 1600 px) ve **EXIF/GPS konum üst verileri temizlenir**. | **Paylaşımdan 24 saat sonra erişime kapanır** ve izleyen **1 saat içinde otomatik saatlik temizlik göreviyle depolamadan fiziksel olarak silinir**. |
+| **İsteğe bağlı fotoğraf açıklaması** (en fazla 100 karakter) | Fotoğrafını görebilen aynı arkadaşlara fotoğrafla birlikte gösterilir. Fotoğraf yayındayken ekleyebilir, değiştirebilir veya kaldırabilirsin. | Fotoğrafla birlikte silinir. |
+| **Şikayetler ve engellemeler** | Bir kullanıcıyı veya fotoğrafı şikayet ettiğinde sebebi, isteğe bağlı notunu ve kimin/neyin şikayet edildiğini saklarız; incelemek için şikayeti (varsa fotoğraf açıklamasıyla birlikte) `offpose@offpose.app` adresine e-postayla iletiriz. Engelleme, o kullanıcının seni bulmasını ve istek göndermesini durdurur. | Şikayet incelenene veya hesaplardan biri silinene kadar; engellemeler, engeli kaldırana veya hesabını silene kadar. |
 
 ### Mac'inde Yerel Olarak Saklananlar
 
 - Oturum belirteçlerin güvenli biçimde **macOS Anahtar Zinciri (Keychain)** içinde saklanır.
-- Basit arayüz tercihleri (ör. karşılama ekranının tamamlanması) yerel `UserDefaults` içinde tutulur.
+- Basit arayüz tercihleri (ör. karşılama ekranının tamamlanması, ayna ve ekran ışığı gibi kamera seçenekleri, Offpose'un girişte açılıp açılmayacağı) yalnızca Mac'inde tutulur ve bize gönderilmez.
 - Arkadaşlarının fotoğrafları `Cache-Control: no-store, private` başlığıyla yalnızca ekranda görünürken bellekte tutulur; akış kilitlendiğinde veya çıkış yapıldığında bellekten temizlenir.
 
 ### Neleri TOPLAMIYORUZ?
@@ -47,7 +49,7 @@ Yalnızca Offpose'un çalışması için zorunlu olan verileri toplarız:
 - **Reklam ve reklam ağları yok.**
 - **Üçüncü taraf davranışsal analitik veya uygulamalar arası takip yok.**
 - **GPS / konum izni yok.** Yalnızca sistem saat dilimi adı okunur.
-- **Arka planda kamera veya mikrofon erişimi yok.** Ön kamera yalnızca bugünkü bildirimi açtığında devreye girer; mikrofon hiçbir zaman kullanılmaz.
+- **Arka planda kamera veya mikrofon erişimi yok.** Ön kamera yalnızca bugünkü bildirimi açtığında veya kamera kontrolünü kendin açtığında devreye girer; kamera kontrolü önizlemesi kaydedilmez ve yüklenmez. Mikrofon hiçbir zaman kullanılmaz.
 - **Kişisel verilerin satılması, kiralanması veya aracılarla paylaşılması söz konusu değildir.**
 
 Offpose, güncellemeleri Sparkle ile `offpose.app` (GitHub Pages üzerinde barındırılır) adresinden indirilen imzalı bir güncelleme dosyasıyla kontrol eder. Bu istek yalnızca standart HTTP başlıklarını (uygulama adı ve sürümü, macOS sürümü) içerir; Sparkle'ın isteğe bağlı sistem profili raporlaması **kapalıdır**.
@@ -58,6 +60,7 @@ Offpose, güncellemeleri Sparkle ile `offpose.app` (GitHub Pages üzerinde barı
 
 - **Paylaşım yapan kabul edilmiş arkadaşlar:** Günlük fotoğrafın yalnızca sana ve kabul edilmiş arkadaşlarına — ve ancak onlar da en son Offpose anında paylaşım yaptılarsa ("paylaşmayan göremez") — görünür.
 - **Kilitli akış gizliliği:** Bir arkadaşın son anı kaçırdıysa sunucularımız fotoğrafına erişimi tamamen engeller. Yalnızca sayısal bir özet görür (ör. "3 arkadaşın paylaştı") — fotoğrafın, kullanıcı adın veya kimliğin gösterilmez.
+- **Kendin silebilirsin:** Yayındaki fotoğrafını menüsünden istediğin an silebilirsin. Arkadaşlarından hemen kaybolur, dosya bir sonraki temizlikte depolamadan kaldırılır; o gün yeni fotoğraf çekemezsin.
 - **24 saat sonra kaybolma:** Paylaşımdan tam 24 saat sonra sunucu erişim kuralları fotoğrafı herkese kapatır; otomatik temizlik görevi takip eden 1 saat içinde dosyayı depolamadan kalıcı olarak siler.
 - **Kullanıcı arama dizini:** Arkadaşlarının seni bulabilmesi için kullanıcı adın, görünen adın ve isteğe bağlı profil fotoğrafın oturum açmış kullanıcılara görünür. E-posta adresin, saat dilimin, cihaz belirtecin ve kaçırma/paylaşım geçmişin hiçbir zaman herkese açık değildir.
 

@@ -6,6 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Offpose</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Wed, 09 Dec 2026 19:50:43 +0300</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.2/Offpose.dmg" length="6986820" type="application/octet-stream" sparkle:edSignature="aQtS8O3d6U9HS4ooMmNiFmno+8/Pty3AApNQkSovy3rexOBpEnks242vmzSl1EGxVkVh4gB7kYj/psppnuXtDg=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Sun, 29 Nov 2026 20:43:59 +0300</pubDate>
             <sparkle:version>2</sparkle:version>
@@ -24,6 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: JNNcSZ3yGPHlcM+4QFA5LENmfgvkvKiOxw3xi2MfLQ+CH0WsK2KKBAirm6xoB6JJVCmFpbHcBA63ctRhKzOQDA==
-length: 1633
+edSignature: BltaQ7HJITsIXKQ5rfWDZYk2oJwkz63LzuokWpOMnLiFcqT+xbl0fyRu9B7twPgEZPsg08pwmiUthQDMHssGDw==
+length: 2235
 -->

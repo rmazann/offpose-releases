@@ -6,7 +6,7 @@ permalink: /privacy/
 # Offpose — Privacy Policy
 
 **Effective Date:** November 29, 2026  
-**Last Updated:** November 29, 2026  
+**Last Updated:** December 9, 2026  
 **Operator / Data Controller:** Ramazan Tutar (individual developer, Türkiye)  
 **Contact:** `offpose@offpose.app`  
 **Website:** `https://offpose.app/`
@@ -35,11 +35,13 @@ We collect only the minimum data needed to run Offpose:
 | **Daily prompt attempts** | Server-side record of whether today's prompt was sent, opened within 60 seconds, posted within the 30-second upload window, or missed — used to enforce the one-chance-per-day and post-to-peek rules fairly. | While your account is active; deleted when you delete your account. |
 | **APNs device token** | Deliver today's time-sensitive Offpose push notification to your Mac via Apple Push Notification service. | Unregistered when you sign out; deleted when you delete your account or if Apple reports the token invalid. |
 | **One front-camera photo per day** | Captured automatically after the 3·2·1 countdown when you open today's alert within 60 seconds. Resized on your Mac (≤ 1600 px) with **EXIF and GPS metadata stripped before upload**. | **Visible for 24 hours after posting**, then blocked immediately on our servers and **physically deleted from storage by an automated hourly cleanup job within the next hour**. |
+| **Optional photo caption** (up to 100 characters) | Shown with your photo to the same friends who can see it. You can add, change, or remove it while the photo is live. | Deleted together with the photo. |
+| **Reports and blocks** | If you report a user or photo, we store the reason, your optional note, and who/what was reported, and e-mail the report (including the reported photo's caption, if any) to `offpose@offpose.app` so we can review it. Blocks stop a user from finding you or sending you requests. | Until the report has been reviewed, or until either account is deleted; blocks until you unblock or delete your account. |
 
 ### Local Storage on Your Mac
 
 - Your authentication session is stored securely in your **macOS Keychain**.
-- Basic interface preferences (such as whether you completed onboarding) are stored locally in macOS `UserDefaults`.
+- Basic interface preferences (such as whether you completed onboarding, camera options like mirroring and screen light, and whether Offpose opens at login) are stored locally on your Mac and never sent to us.
 - Friends' post photos are fetched on demand with `Cache-Control: no-store, private`, held only in memory while visible on screen, and cleared when your feed locks or you sign out.
 
 ### What We Do NOT Collect
@@ -47,7 +49,7 @@ We collect only the minimum data needed to run Offpose:
 - **No ads and no ad networks.**
 - **No third-party behavioral analytics or cross-app tracking.**
 - **No GPS or location permission.** We only read your Mac's system time zone name.
-- **No background camera or microphone access.** Your front camera activates only when you actively open today's Offpose alert, and Offpose never uses your microphone.
+- **No background camera or microphone access.** Your front camera activates only when you actively open today's Offpose alert or open the camera check yourself; the camera check preview is never saved or uploaded. Offpose never uses your microphone.
 - **No selling, renting, or brokering of personal data — ever.**
 
 Offpose checks for updates with Sparkle by downloading a signed update feed from `offpose.app` (hosted on GitHub Pages). The request carries only standard HTTP headers (app name and version, macOS version); Sparkle's optional system-profile reporting is **disabled**.
@@ -58,6 +60,7 @@ Offpose checks for updates with Sparkle by downloading a signed update feed from
 
 - **Accepted friends who also posted:** Your daily photo is accessible only to you and your accepted friends — and only while they have posted for their most recent Offpose moment ("post to peek").
 - **Locked feed privacy:** If a friend missed their latest Offpose, our servers block access to your photo completely. They see only a numeric count (for example, "3 friends posted") — never your photo, username, or identity.
+- **Delete it yourself:** You can delete your live photo at any time from its menu. It disappears for your friends immediately and the stored file is removed by the next cleanup run; you can't take another photo that day.
 - **24-hour disappearance:** Exactly 24 hours after a photo is posted, server-side rules deny all access to it, and our cleanup job removes the stored file within the next hour.
 - **Public profile directory:** Your username, display name, and optional avatar are visible to signed-in users so friends can search for you and send friend requests. Your e-mail address, time zone, device token, and missed/posted history are never public.
 
