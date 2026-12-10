@@ -5,7 +5,7 @@ permalink: /privacy/
 # Offpose — Privacy Policy
 
 **Effective Date:** November 29, 2026  
-**Last Updated:** December 9, 2026  
+**Last Updated:** December 10, 2026  
 **Operator / Data Controller:** Ramazan Tutar (individual developer, Türkiye)  
 **Contact:** `hi@offpose.app`  
 **Website:** `https://offpose.app/`
@@ -74,7 +74,8 @@ We rely on a small set of infrastructure providers solely to operate Offpose. Th
 | Provider | Role | Region / Location | Privacy Policy |
 |---|---|---|---|
 | **Supabase** | Database, authentication, private file storage, edge functions, scheduled cleanup & prompt jobs | EU (Frankfurt, Germany) | [supabase.com/privacy](https://supabase.com/privacy) |
-| **Resend** | Transactional e-mail delivery (verification and password-reset codes and account security notices only; no marketing e-mails) | EU (Ireland) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| **Brevo** | Transactional e-mail delivery (verification and password-reset codes and account security notices only; no marketing e-mails) | EU (France) | [brevo.com/legal/privacypolicy](https://www.brevo.com/legal/privacypolicy/) |
+| **Resend** | Internal e-mail alerts to us when a post is reported (no e-mails are sent to you through Resend) | EU (Ireland) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
 | **Sentry** (Functional Software, Inc.) | Crash and error reports (no e-mail, username, photos, or IP address) | EU (Frankfurt, Germany) | [sentry.io/privacy](https://sentry.io/privacy/) |
 | **Apple (APNs & Sign in with Apple)** | Delivering daily push notifications to macOS; optional Sign in with Apple authentication | Global (Apple infrastructure) | [apple.com/privacy](https://www.apple.com/privacy/) |
 | **Google (Google Sign-In)** | Optional Google Sign-In authentication (used only if you choose "Continue with Google") | Global (Google infrastructure) | [policies.google.com/privacy](https://policies.google.com/privacy) |
@@ -137,7 +138,7 @@ Under Article 11 of Law No. 6698 (**KVKK**), you have the right to:
 
 We process your personal data based on Article 5(2)(c) (performance of our service agreement with you), Article 5(2)(f) (legitimate interests such as account security and preventing abuse), and Article 5(1) (explicit consent where required). To exercise your KVKK rights, e-mail `hi@offpose.app`. We will respond as soon as possible and within **30 days**.
 
-**Transfers abroad (KVKK Art. 9):** Our service providers process data outside Türkiye (Supabase and Resend in the EU; Apple and Google globally). These transfers rely on standard contracts with the providers under Article 9(4) of Law No. 6698, which we notify to the Personal Data Protection Authority as required.
+**Transfers abroad (KVKK Art. 9):** Our service providers process data outside Türkiye (Supabase, Brevo and Resend in the EU; Apple and Google globally). These transfers rely on standard contracts with the providers under Article 9(4) of Law No. 6698, which we notify to the Personal Data Protection Authority as required.
 
 ### For Users in the EU / EEA & UK (GDPR)
 

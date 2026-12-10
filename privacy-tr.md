@@ -5,7 +5,7 @@ permalink: /privacy-tr/
 # Offpose — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
 **Yürürlük Tarihi:** 29 Kasım 2026  
-**Son Güncelleme:** 9 Aralık 2026  
+**Son Güncelleme:** 10 Aralık 2026  
 **Veri Sorumlusu / Geliştirici:** Ramazan Tutar (bireysel geliştirici, Türkiye)  
 **İletişim:** `hi@offpose.app`  
 **Web Sitesi:** `https://offpose.app/`
@@ -74,7 +74,8 @@ Offpose'u çalıştırmak için yalnızca aşağıdaki sınırlı altyapı sağl
 | Sağlayıcı | Görev | Bölge / Konum | Gizlilik Politikası |
 |---|---|---|---|
 | **Supabase** | Veritabanı, kimlik doğrulama, özel dosya depolama, Edge Functions, zamanlanmış görevler ve temizlik | AB (Frankfurt, Almanya) | [supabase.com/privacy](https://supabase.com/privacy) |
-| **Resend** | Yalnızca işlemsel e-posta gönderimi (doğrulama ve şifre sıfırlama kodları ile hesap güvenliği bildirimleri; pazarlama e-postası yok) | AB (İrlanda) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| **Brevo** | Yalnızca işlemsel e-posta gönderimi (doğrulama ve şifre sıfırlama kodları ile hesap güvenliği bildirimleri; pazarlama e-postası yok) | AB (Fransa) | [brevo.com/legal/privacypolicy](https://www.brevo.com/legal/privacypolicy/) |
+| **Resend** | Bir gönderi şikâyet edildiğinde bize giden dahili e-posta uyarıları (sana Resend üzerinden e-posta gönderilmez) | AB (İrlanda) | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
 | **Sentry** (Functional Software, Inc.) | Çökme ve hata raporları (e-posta, kullanıcı adı, fotoğraf veya IP adresi içermez) | AB (Frankfurt, Almanya) | [sentry.io/privacy](https://sentry.io/privacy/) |
 | **Apple (APNs ve Apple ile Giriş)** | macOS'a günlük bildirim iletimi; tercih edersen Apple ile giriş | Küresel (Apple altyapısı) | [apple.com/privacy](https://www.apple.com/privacy/) |
 | **Google (Google ile Giriş)** | Yalnızca "Google ile devam et" seçeneğini kullandığında kimlik doğrulama | Küresel (Google altyapısı) | [policies.google.com/privacy](https://policies.google.com/privacy) |
@@ -132,7 +133,7 @@ KVKK'nın 10. maddesi kapsamında aydınlatma ve 11. maddesi kapsamındaki hakla
 - **KVKK m. 11 hakların:** Kişisel verilerinin işlenip işlenmediğini öğrenme; işlenmişse bilgi talep etme; işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini ve bunun üçüncü kişilere bildirilmesini isteme; KVKK m. 7 çerçevesinde silinmesini veya yok edilmesini isteme; münhasıran otomatik sistemlerle analiz sonucu aleyhine bir sonucun ortaya çıkmasına itiraz etme; kanuna aykırı işleme sebebiyle zarara uğrarsan giderilmesini talep etme.
 - **Başvuru:** Haklarını kullanmak için `hi@offpose.app` adresine e-posta gönderebilirsin. Başvuruların en kısa sürede ve en geç **30 gün** içinde yanıtlanır.
 
-**Yurt dışına aktarım (KVKK m. 9):** Hizmet sağlayıcılarımız verileri Türkiye dışında işler (Supabase ve Resend AB'de; Apple ve Google küresel olarak). Bu aktarımlar, 6698 sayılı Kanun'un 9. maddesinin 4. fıkrası uyarınca sağlayıcılarla yapılan standart sözleşmelere dayanır; standart sözleşmeler kanunun öngördüğü şekilde Kişisel Verileri Koruma Kurumu'na bildirilir.
+**Yurt dışına aktarım (KVKK m. 9):** Hizmet sağlayıcılarımız verileri Türkiye dışında işler (Supabase, Brevo ve Resend AB'de; Apple ve Google küresel olarak). Bu aktarımlar, 6698 sayılı Kanun'un 9. maddesinin 4. fıkrası uyarınca sağlayıcılarla yapılan standart sözleşmelere dayanır; standart sözleşmeler kanunun öngördüğü şekilde Kişisel Verileri Koruma Kurumu'na bildirilir.
 
 ### Avrupa Birliği / AEA ve Birleşik Krallık Kullanıcıları İçin (GDPR)
 
