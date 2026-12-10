@@ -6,6 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Offpose</title>
         <item>
+            <title>0.1.5</title>
+            <pubDate>Thu, 10 Dec 2026 22:29:58 +0300</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.5/Offpose.dmg" length="14041071" type="application/octet-stream" sparkle:edSignature="V6x9jlp+gxB48LnsE+zOHClGHrTNBKbfQ+imM740lxNNzAlslBJ3MIGoZhwdbLaElRDADv1FTIcO7QR1lb2VDw=="/>
+        </item>
+        <item>
             <title>0.1.4</title>
             <pubDate>Thu, 10 Dec 2026 02:19:52 +0300</pubDate>
             <sparkle:version>19</sparkle:version>
@@ -29,17 +37,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.2/Offpose.dmg" length="6986820" type="application/octet-stream" sparkle:edSignature="aQtS8O3d6U9HS4ooMmNiFmno+8/Pty3AApNQkSovy3rexOBpEnks242vmzSl1EGxVkVh4gB7kYj/psppnuXtDg=="/>
         </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Sun, 29 Nov 2026 20:43:59 +0300</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.1/Offpose.dmg" length="6432488" type="application/octet-stream" sparkle:edSignature="nt/iwtbiFX4GRJW9EM/4IqhSxpnagUtuaw+Dv3WamacYbC0lpEFserEWP1Dwkt0P0XMtk09IqFCFsgRXdjbKAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5QBk4VAaBMrgTJrjNB9aDu3cdTMIwhtrD41xeOnI7J2FcOWI29BUcsAYX+oEkkwu5rWsXRdwNLPl9zWtVF2UAg==
-length: 2839
+edSignature: o5YHYTElAzAQB6zW0E1pLRD12O0fUeyXsk7pacQ+ZBty4OCrDu5SGK+Pk2jAWKwa3f11MWLH4ORyBB7WaIcpBA==
+length: 2841
 -->
