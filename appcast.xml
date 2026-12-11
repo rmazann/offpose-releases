@@ -6,6 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Offpose</title>
         <item>
+            <title>0.1.9</title>
+            <pubDate>Sat, 12 Dec 2026 02:23:58 +0300</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.9/Offpose.dmg" length="14685684" type="application/octet-stream" sparkle:edSignature="drMWqyWXPy+r4akSqOT9TYR9rxqTgqGPV+5cBDfcSGctmW/BIzFL6Zld8aMwAsukTa3cQMlWnp5HwerLAGy8CQ=="/>
+        </item>
+        <item>
             <title>0.1.8</title>
             <pubDate>Fri, 11 Dec 2026 16:20:06 +0300</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -21,25 +29,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.7/Offpose.dmg" length="14651326" type="application/octet-stream" sparkle:edSignature="NivBIBpU1h/gfDxr0szVJeoMMyvPuwtQplsSmdb+6llOv1E6EQ6Zdgj2Ffn64macoCbd7MXKsWA2FSfLXc+TCA=="/>
         </item>
-        <item>
-            <title>0.1.6</title>
-            <pubDate>Thu, 10 Dec 2026 23:07:10 +0300</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.6/Offpose.dmg" length="14059483" type="application/octet-stream" sparkle:edSignature="gPuVd14yjkpS1dUOc5QtIvKSzcg0obOVToOifA6LUieznARaWbU8louQshIDmCqJmj+jfbYC6MIb29XP3FOvCA=="/>
-        </item>
-        <item>
-            <title>0.1.5</title>
-            <pubDate>Thu, 10 Dec 2026 22:29:58 +0300</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/rmazann/offpose-releases/releases/download/v0.1.5/Offpose.dmg" length="14041071" type="application/octet-stream" sparkle:edSignature="V6x9jlp+gxB48LnsE+zOHClGHrTNBKbfQ+imM740lxNNzAlslBJ3MIGoZhwdbLaElRDADv1FTIcO7QR1lb2VDw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: oXfqsYhWDco3kCjjp9VGJBJaExmDLShAqPKhsAZjkhsjAigryY1IEsve4oIvyz0pTAtElnB4eNUfRHWVW4TJCQ==
-length: 2843
+edSignature: fYCb65xNKEb5UKQziObT9DJ6G3LK0Ot0Ez4HkUsH7+AOUHtMTKdBQ3L3nuO8Wey+JO7H6OEFjw93ewDz4SMVCQ==
+length: 2240
 -->
